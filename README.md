@@ -96,12 +96,6 @@ This project demonstrates how raw operational data can be transformed into meani
 
 ---
 
-## 📷 Dashboard Preview
-
-*(Add screenshots here from Tableau dashboards)*
-
----
-
 ## 👤 Author
 
 **Basit Abdul**  
